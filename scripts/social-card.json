@@ -1,0 +1,18 @@
+{
+  "slug": "casinoradar-rd",
+  "name": "CasinoRadar RD",
+  "headline": "Información y protección.\nConoce los riesgos.",
+  "subtitle": "Licencias · Alertas · Protección del consumidor",
+  "bg": "#293642",
+  "accent": "#e4ce9a",
+  "mark": "CR",
+  "public": ".",
+  "image": "social-card.png",
+  "pages": [
+    "index.html",
+    "en/index.html",
+    "de/index.html",
+    "fr/index.html",
+    "it/index.html"
+  ]
+}
