@@ -41,7 +41,7 @@ ${alternates}
 <meta property="og:title" content="${escape(t.hero)} · CasinoRadar RD">
 <meta property="og:description" content="${escape(t.intro)}">
 <meta property="og:url" content="${origin + urls[lang]}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CasinoRadar RD"><meta property="og:image" content="${origin}/social-card.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CasinoRadar RD"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escape(t.hero)} · CasinoRadar RD"><meta name="twitter:description" content="${escape(t.intro)}"><meta name="twitter:image" content="${origin}/social-card.png"><meta name="twitter:image:alt" content="CasinoRadar RD">
 <meta name="theme-color" content="#102923">
 <link rel="icon" href="/radar.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
