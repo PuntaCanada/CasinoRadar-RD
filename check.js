@@ -94,3 +94,5 @@ document.addEventListener('visibilitychange', () => {
     if (result.dataset.state) form.requestSubmit();
   }
 });
+
+(()=>{const b=document.createElement('button');b.type='button';b.className='back-to-top';b.hidden=true;b.textContent='↑';b.title=({es:'Volver arriba',en:'Back to top',de:'Nach oben',fr:'Retour en haut',it:'Torna in alto'})[document.documentElement.lang]||'Back to top';b.setAttribute('aria-label',b.title);document.body.append(b);const update=()=>{b.hidden=scrollY<400};addEventListener('scroll',update,{passive:true});addEventListener('pageshow',update);update();b.onclick=()=>{const h=document.querySelector('h1')||document.body;h.setAttribute('tabindex','-1');h.focus({preventScroll:true});scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}})();
