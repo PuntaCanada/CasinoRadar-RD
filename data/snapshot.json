@@ -2,22 +2,22 @@
   "registry": {
     "url": "https://dgja.gob.do/juegos-autorizados/",
     "status": "unavailable",
-    "checkedAt": "2026-12-03T10:25:32.194Z",
+    "checkedAt": "2026-12-04T17:11:46.138Z",
     "retrievedAt": null,
     "records": []
   },
   "warnings": {
     "url": "https://dgja.gob.do/sanciones/",
     "status": "unavailable",
-    "checkedAt": "2026-12-03T10:25:32.194Z",
+    "checkedAt": "2026-12-04T17:11:46.138Z",
     "retrievedAt": null,
     "records": []
   },
   "news": {
     "url": "https://dgja.gob.do/noticias/",
     "status": "ok",
-    "checkedAt": "2026-12-03T10:25:32.194Z",
-    "retrievedAt": "2026-12-03T10:25:32.194Z",
+    "checkedAt": "2026-12-04T17:11:46.138Z",
+    "retrievedAt": "2026-12-04T17:11:46.138Z",
     "records": [
       {
         "title": "Resolución Núm.05-2026 que establece medidas para el cumplimiento de los límites legales de premiación, la prevención de prácticas de competencias desleal, el control de las plataformas tecnológicas y la prohibición de la comercialización ambulante y de sorteos no autorizados.",
