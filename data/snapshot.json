@@ -2,22 +2,22 @@
   "registry": {
     "url": "https://dgja.gob.do/juegos-autorizados/",
     "status": "unavailable",
-    "checkedAt": "2026-12-07T21:59:38.928Z",
+    "checkedAt": "2026-12-08T20:38:44.369Z",
     "retrievedAt": null,
     "records": []
   },
   "warnings": {
     "url": "https://dgja.gob.do/sanciones/",
     "status": "unavailable",
-    "checkedAt": "2026-12-07T21:59:38.928Z",
+    "checkedAt": "2026-12-08T20:38:44.369Z",
     "retrievedAt": null,
     "records": []
   },
   "news": {
     "url": "https://dgja.gob.do/noticias/",
     "status": "ok",
-    "checkedAt": "2026-12-07T21:59:38.928Z",
-    "retrievedAt": "2026-12-07T21:59:38.928Z",
+    "checkedAt": "2026-12-08T20:38:44.369Z",
+    "retrievedAt": "2026-12-08T20:38:44.369Z",
     "records": [
       {
         "title": "Comunicado sobre el pago de sobrepremios",
