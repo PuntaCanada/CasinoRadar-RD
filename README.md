@@ -1,6 +1,6 @@
 # CasinoRadar RD
 
-Independent gambling regulation and consumer information for the Dominican Republic, in Spanish, English, German, French and Italian. The site has no advertising, operator links or analytics. Requests are compared locally by exact DNS hostname, preserving all subdomains.
+Independent gambling regulation and consumer information for the Dominican Republic, in Spanish, English, German, French and Italian. The site has no advertising or operator links. Cloudflare Web Analytics measures public page visits and performance only; the app never submits the hostname lookup. Requests are compared locally by exact DNS hostname, preserving all subdomains.
 
 ## Run and verify
 
